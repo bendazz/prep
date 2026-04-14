@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vocabulary Explorer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Vocabulary</h1>
+  <div id="vocab-container"></div>
+
+  <h2>Encode</h2>
+  <div id="encode-section">
+    <input type="text" id="encode-input" placeholder="Type a string to encode...">
+    <button id="encode-btn">Encode</button>
+    <div id="encode-result"></div>
+  </div>
+  <h2>Embed</h2>
+  <div id="embed-section">
+    <select id="embed-select"></select>
+    <div id="embed-result"></div>
+    <canvas id="embed-plot" width="400" height="400"></canvas>
+  </div>
+  <h2>Embedding Lookup Table</h2>
+  <div id="table-section">
+    <canvas id="table-plot" width="500" height="500"></canvas>
+    <table id="embed-table">
+      <thead>
+        <tr>
+          <th>Char</th>
+          <th>Index</th>
+          <th>Embedding</th>
+        </tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+  </div>
+  <h2>Embed a String</h2>
+  <div id="embed-string-section">
+    <input type="text" id="embed-string-input" placeholder="Type a string to embed...">
+    <button id="embed-string-btn">Embed</button>
+    <div id="embed-string-result"></div>
+    <canvas id="embed-string-plot" width="500" height="500"></canvas>
+  </div>
+  <h2>Predict Next Character</h2>
+  <div id="predict-section">
+    <input type="text" id="predict-input" placeholder="Type a string...">
+    <button id="predict-btn">Predict</button>
+    <canvas id="predict-plot" width="500" height="500"></canvas>
+    <div id="predict-result"></div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

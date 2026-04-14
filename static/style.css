@@ -1,0 +1,283 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Courier New", monospace;
+  background: #1a1a2e;
+  color: #e0e0e0;
+  padding: 2rem;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 2rem;
+  color: #00d4ff;
+  font-size: 1.8rem;
+}
+
+#vocab-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  justify-content: center;
+}
+
+.vocab-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.25rem;
+}
+
+.token {
+  background: #16213e;
+  border: 2px solid #00d4ff;
+  border-radius: 8px;
+  padding: 0.5rem 0.75rem;
+  font-size: 1.2rem;
+  min-width: 2.5rem;
+  text-align: center;
+  color: #fff;
+}
+
+.arrow {
+  color: #00d4ff;
+  font-size: 1rem;
+}
+
+.index {
+  font-size: 0.85rem;
+  color: #888;
+}
+
+h2 {
+  text-align: center;
+  margin-top: 2.5rem;
+  margin-bottom: 1rem;
+  color: #00d4ff;
+  font-size: 1.4rem;
+}
+
+#encode-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+}
+
+#encode-input {
+  font-family: "Courier New", monospace;
+  font-size: 1.1rem;
+  padding: 0.5rem 1rem;
+  border: 2px solid #00d4ff;
+  border-radius: 8px;
+  background: #16213e;
+  color: #fff;
+  width: 20rem;
+  text-align: center;
+}
+
+#encode-btn {
+  font-family: "Courier New", monospace;
+  font-size: 1rem;
+  padding: 0.5rem 1.5rem;
+  border: 2px solid #00d4ff;
+  border-radius: 8px;
+  background: #00d4ff;
+  color: #1a1a2e;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+#encode-btn:hover {
+  background: #00b8d9;
+}
+
+#encode-result {
+  margin-top: 0.5rem;
+  font-size: 1.1rem;
+  min-height: 1.5rem;
+}
+
+#embed-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+}
+
+#embed-select {
+  font-family: "Courier New", monospace;
+  font-size: 1.1rem;
+  padding: 0.5rem 1rem;
+  border: 2px solid #00d4ff;
+  border-radius: 8px;
+  background: #16213e;
+  color: #fff;
+  text-align: center;
+}
+
+#embed-result {
+  margin-top: 0.5rem;
+  font-size: 1.1rem;
+  min-height: 1.5rem;
+}
+
+#embed-plot {
+  margin-top: 1rem;
+  border: 2px solid #00d4ff;
+  border-radius: 8px;
+  background: #16213e;
+}
+
+#table-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+#table-plot {
+  border: 2px solid #00d4ff;
+  border-radius: 8px;
+  background: #16213e;
+}
+
+#embed-table {
+  border-collapse: collapse;
+  font-size: 1rem;
+}
+
+#embed-table th,
+#embed-table td {
+  border: 1px solid #444;
+  padding: 0.4rem 1rem;
+  text-align: center;
+}
+
+#embed-table th {
+  background: #16213e;
+  color: #00d4ff;
+}
+
+#embed-table td {
+  background: #1a1a2e;
+}
+
+#embed-string-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+}
+
+#embed-string-input {
+  font-family: "Courier New", monospace;
+  font-size: 1.1rem;
+  padding: 0.5rem 1rem;
+  border: 2px solid #00d4ff;
+  border-radius: 8px;
+  background: #16213e;
+  color: #fff;
+  width: 20rem;
+  text-align: center;
+}
+
+#embed-string-btn {
+  font-family: "Courier New", monospace;
+  font-size: 1rem;
+  padding: 0.5rem 1.5rem;
+  border: 2px solid #00d4ff;
+  border-radius: 8px;
+  background: #00d4ff;
+  color: #1a1a2e;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+#embed-string-btn:hover {
+  background: #00b8d9;
+}
+
+#embed-string-result {
+  margin-top: 0.5rem;
+  font-size: 1rem;
+  min-height: 1.5rem;
+}
+
+#embed-string-result table {
+  border-collapse: collapse;
+  font-size: 1rem;
+}
+
+#embed-string-result th,
+#embed-string-result td {
+  border: 1px solid #444;
+  padding: 0.4rem 1rem;
+  text-align: center;
+}
+
+#embed-string-result th {
+  background: #16213e;
+  color: #00d4ff;
+}
+
+#embed-string-result td {
+  background: #1a1a2e;
+}
+
+#embed-string-plot {
+  border: 2px solid #00d4ff;
+  border-radius: 8px;
+  background: #16213e;
+}
+
+#predict-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+}
+
+#predict-input {
+  font-family: "Courier New", monospace;
+  font-size: 1.1rem;
+  padding: 0.5rem 1rem;
+  border: 2px solid #00d4ff;
+  border-radius: 8px;
+  background: #16213e;
+  color: #fff;
+  width: 20rem;
+  text-align: center;
+}
+
+#predict-btn {
+  font-family: "Courier New", monospace;
+  font-size: 1rem;
+  padding: 0.5rem 1.5rem;
+  border: 2px solid #00d4ff;
+  border-radius: 8px;
+  background: #00d4ff;
+  color: #1a1a2e;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+#predict-btn:hover {
+  background: #00b8d9;
+}
+
+#predict-plot {
+  border: 2px solid #00d4ff;
+  border-radius: 8px;
+  background: #16213e;
+}
+
+#predict-result {
+  font-size: 1.2rem;
+  min-height: 1.5rem;
+  color: #fff;
+}
